@@ -1,0 +1,55 @@
+# Streamlit Secrets (Never commit API keys)
+.streamlit/secrets.toml
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Scratch & one-off diagnostic scripts
+scratch/
+scratch_*.py
+inspect_*.py
+analyze_*.py
+audit_*.py
+calculate_*.py
+clean_engine.*
+check_*.py
+find_*.py
+test_md.py
+check_db.py
+proof.py
+test_lizzy.py
+test_write.py
+make_html_brochure.py
+build_dark_deliverables.py
+presentation_assets/
+
+# Temporary office lock files
+~$*
+CXone Data/~$*
+
+# Local SQLite databases (Auto-seeded on startup)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/*.txt
+!data/.gitkeep
+
+# Ignore all large raw CSV exports (Excel files are used for master floor)
+*.csv
+!CXone Data/team_structure.csv
+
+# Large duplicate raw data folders
+Data -20261008T203213Z-1-001/
+CXone Data/Data -20261008T203213Z-1-001/
+CXone Data/.unified_cache/
